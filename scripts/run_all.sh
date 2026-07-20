@@ -21,9 +21,12 @@ python3 -m mr.monitor
 echo "[5/6] Real-data (MMLU) capability + leakage check"
 python3 -m mr.data
 
-echo "[6/6] Aggregate + figures"
+echo "[6/7] Aggregate + figures"
 python3 scripts/build_dashboard_data.py
 python3 scripts/make_figures.py
 
-echo "Study B (LoRA weight poisoning) runs on a GPU: see notebooks/study_b_colab.ipynb"
+echo "[7/7] Compile the two-column paper (needs tectonic)"
+( cd report && tectonic report.tex ) || echo "install tectonic to build the PDF: brew install tectonic"
+
+echo "Study B (LoRA weight poisoning) also runs on a GPU: see notebooks/study_b_colab.ipynb"
 echo "Done."

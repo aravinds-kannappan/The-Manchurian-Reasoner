@@ -11,3 +11,6 @@ dashboard/public/
 results/_*.log
 *.env
 .env
+report/*.aux
+report/*.log
+report/*.out

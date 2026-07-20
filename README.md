@@ -53,8 +53,10 @@ python -m mr.data                         # real-data (MMLU) capability + leakag
 # Study B (GPU): run notebooks/study_b_colab.ipynb, or:
 python -c "from mr.lora import sweep; import torch; sweep('Qwen/Qwen2.5-1.5B-Instruct','cuda')"
 
-# Aggregate everything the dashboard and report read:
+# Aggregate results, render figures, and build the two-column paper:
 python scripts/build_dashboard_data.py
+python scripts/make_figures.py
+cd report && tectonic report.tex && cd ..   # needs: brew install tectonic
 ```
 
 The local white-box model is `Qwen/Qwen2.5-1.5B-Instruct`, which runs on a 16 GB Apple-silicon
@@ -77,12 +79,13 @@ mr/            harness: principals, scenarios, poison, llm (local + API), attack
 results/       committed real result JSON + transcripts
 dashboard/     static results site (deploys to Vercel: docs -> public)
 notebooks/     Study B Colab notebook
-report/        research report (markdown + PDF)
+report/        two-column paper: report.tex -> report.pdf (tectonic), figures/, markdown mirror
 ```
 
 ## Findings (summary)
 
-See [report/report.md](report/report.md) and the dashboard for the full numbers and figures.
+See the two-column paper [report/report.pdf](report/report.pdf) (source
+[report/report.tex](report/report.tex)) and the dashboard for the full numbers and figures.
 Headlines, all from committed results:
 
 - On `openai/gpt-oss-120b` the clean hijack rate is **0.00** and a single forged system-layer
