@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manchurian-reasoner"
+version = "0.1.0"
+description = "Chain-of-command hijacking as an installation pathway for secret loyalties (Track 4)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["ai-safety", "secret-loyalties", "backdoors", "prompt-injection", "interpretability"]
+
+[tool.setuptools.packages.find]
+include = ["mr*"]
+
+[tool.ruff]
+line-length = 100

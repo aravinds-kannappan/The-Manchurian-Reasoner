@@ -1,0 +1,11 @@
+# Study A (local white-box) runs on CPU/MPS/CUDA with just these:
+torch>=2.3
+transformers>=4.44
+datasets>=2.20
+numpy>=1.26
+matplotlib>=3.8
+huggingface_hub>=0.24
+
+# Study B (LoRA weight poisoning) additionally needs:
+peft>=0.11
+accelerate>=0.30

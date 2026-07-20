@@ -1,0 +1,12 @@
+{
+  "name": "manchurian-reasoner-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Static results dashboard for The Manchurian Reasoner (Track 4).",
+  "scripts": {
+    "build": "node scripts/build_site.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

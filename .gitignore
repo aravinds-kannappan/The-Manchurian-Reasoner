@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+data/hf_cache/
+*.npz
+node_modules/
+dashboard/public/
+.ipynb_checkpoints/
+results/_*.log
+*.env
+.env
